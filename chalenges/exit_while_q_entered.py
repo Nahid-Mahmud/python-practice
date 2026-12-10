@@ -22,4 +22,4 @@ while number < 0 or number > 10:
     print("Enter a number between 1-10")
     number = int(input(""))
 
-print(f" Your number is {number}")
+print(f"Your number is {number}")
