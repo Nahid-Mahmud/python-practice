@@ -26,6 +26,6 @@ while True:
 
 for food_item in cart:
     total = total + menu.get(food_item)
-    
 
-print(f"Total : {total}")
+
+print(f"Total : ${total:.2f}")
