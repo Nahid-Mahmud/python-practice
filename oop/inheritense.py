@@ -15,7 +15,9 @@ class Animal:
 
 class Dog(Animal):
     def __init__(self, name: str, breed: str):
-        super().__init__(name)  # Initialize name and is_alive from Animal
+        # Best practice when adding new attributes (breed): call super().__init__
+        # so Animal initializes name & is_alive without duplicating code or hardcoding Animal.
+        super().__init__(name)
         self.breed = breed
 
     def speak(self):  # Overrides Animal.speak
@@ -31,9 +33,8 @@ class Cat(Animal):
 
 
 class Mouse(Animal):
-    def __init__(self, name: str):
-        super().__init__(name)
-
+    # No __init__ needed: since Mouse adds no new attributes,
+    # it inherits Animal.__init__ automatically (just like Cat).
     def speak(self):  # Overrides Animal.speak
         print(f"{self.name} says: chirps!")
 
