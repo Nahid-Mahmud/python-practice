@@ -31,3 +31,9 @@ chrore2.start()
 
 chrore3 = threading.Thread(target=get_mail)
 chrore3.start()
+
+chrore1.join()
+chrore2.join()
+chrore3.join()
+
+print("all finished")
