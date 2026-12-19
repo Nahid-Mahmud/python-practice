@@ -3,9 +3,6 @@
 A collection of small scripts and mini-challenges documenting my journey learning Python—from basic input/output to OOP, file handling, API calls, and multithreading.
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
-![License](https://img.shields.io/badge/License-TODO-lightgrey)
-
-> TODO: Add a `LICENSE` file and update the license badge above once you choose one (e.g., MIT).
 
 ---
 
@@ -324,7 +321,7 @@ Pizza area: 706.86 cm^2
 
 - Writing automated tests with `pytest`
 - Reading and parsing JSON safely with error handling for `requests` (status codes, timeouts)
-- Organizing scripts into clean packages with a `requirements.txt` and `LICENSE`
+- Organizing scripts into clean packages with a `requirements.txt`
 - Exploring `async`/`await` alongside multithreading
 
 ---
@@ -332,10 +329,6 @@ Pizza area: 706.86 cm^2
 ## 🤝 Contributing
 
 This is a personal learning repo, so feel free to fork it, practice along, or open an issue if you spot a bug or have a tip to share!
-
-## 📄 License
-
-TODO: Choose a license (for example, MIT) and add a `LICENSE` file to this repository.
 
 ---
 
